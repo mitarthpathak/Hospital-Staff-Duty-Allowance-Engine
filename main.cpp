@@ -100,6 +100,7 @@ int main(){
     desk.addStaff(new DoctorStaff(102, "navneet", 500, 8));
     desk.addStaff(new TechnicianStaff(103, "mohit", 500, 5));
     desk.addStaff(new NurseStaff(104, "nooren", 500, 10));
+    desk.addStaff(new TechnicianStaff(104, "deep", 500, 10));
     desk.printSummary();
 
     return 0;
